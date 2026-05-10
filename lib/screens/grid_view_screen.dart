@@ -7,12 +7,12 @@ class GridViewScreen extends StatelessWidget {
     {"name": "Flower", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7j6OaLFw-qRMOEf4KTcKrscGgNBPr8zqubQ&s"},
     {"name": "Decor", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XOjw8_DcEItHGAoPCxWOtC6cp8dmbD55Tg&s"},
     {"name": "Food", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf4Ns8tAS2dz8SbOYfh_XsKVYpCJzuCIIijQ&s"},
-    {"name": "Fruits", "img": "https://media.istockphoto.com/id/467652436/photo/fresh-mixed-fruits.jpg?s=612x612&w=0&k=20&c=sikWvsKC3oigZoxA44zaVCq2xSQb419bCP9J0q1eKBs=3"},
+    {"name": "Fruits", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYNPbE8XY4symdwxRKgf2WPKJU0tCRllcIpQ&s"},
     {"name": "Bakery", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5W_YAmmLzhGlw24vNBWAmDIo1_cTu2WPnRQ&s"},
-    {"name": "Trek", "img": "https://picsum.photos/205"},
-    {"name": "River", "img": "https://picsum.photos/206"},
-    {"name": "Study", "img": "https://picsum.photos/207"},
-    {"name": "Wall", "img": "https://picsum.photos/208"},
+    {"name": "Trek", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThOsXmspeQNXxnYrRCgJjrrRwqzBjRqBVx2g&s"},
+    {"name": "River", "img": "https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cml2ZXJ8ZW58MHx8MHx8fDA%3D"},
+    {"name": "Study", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaFifG6zbuyrBCHBbwpN7PAxtAAdmV_34aXg&s"},
+    {"name": "Krishna", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi_Wvg4eNg1wKNqrttPYKCXFIkgnGM8403Fw&s"},
   ];
 
   @override
