@@ -4,15 +4,15 @@ class GridViewScreen extends StatelessWidget {
   const GridViewScreen({super.key});
 
   final List<Map<String, String>> items = const [
-    {"name": "Item 1", "img": "https://picsum.photos/200"},
-    {"name": "Item 2", "img": "https://picsum.photos/201"},
-    {"name": "Item 3", "img": "https://picsum.photos/202"},
-    {"name": "Item 4", "img": "https://picsum.photos/203"},
-    {"name": "Item 5", "img": "https://picsum.photos/204"},
-    {"name": "Item 6", "img": "https://picsum.photos/205"},
-    {"name": "Item 7", "img": "https://picsum.photos/206"},
-    {"name": "Item 8", "img": "https://picsum.photos/207"},
-    {"name": "Item 9", "img": "https://picsum.photos/208"},
+    {"name": "Flower", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7j6OaLFw-qRMOEf4KTcKrscGgNBPr8zqubQ&s"},
+    {"name": "Decor", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XOjw8_DcEItHGAoPCxWOtC6cp8dmbD55Tg&s"},
+    {"name": "Food", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf4Ns8tAS2dz8SbOYfh_XsKVYpCJzuCIIijQ&s"},
+    {"name": "Fruits", "img": "https://media.istockphoto.com/id/467652436/photo/fresh-mixed-fruits.jpg?s=612x612&w=0&k=20&c=sikWvsKC3oigZoxA44zaVCq2xSQb419bCP9J0q1eKBs=3"},
+    {"name": "Bakery", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5W_YAmmLzhGlw24vNBWAmDIo1_cTu2WPnRQ&s"},
+    {"name": "Trek", "img": "https://picsum.photos/205"},
+    {"name": "River", "img": "https://picsum.photos/206"},
+    {"name": "Study", "img": "https://picsum.photos/207"},
+    {"name": "Wall", "img": "https://picsum.photos/208"},
   ];
 
   @override
